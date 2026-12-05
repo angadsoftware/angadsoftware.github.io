@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.kick" name="Kick" version="1.0.3" provider-name="ANGAD Software">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Watch Kick.com live streams, VODs and clips</summary>
+    <description lang="en_GB">Browse live streams and categories, search channels by name, keep a favourites list, and watch live streams, past broadcasts and clips from Kick.com. Unofficial add-on, not affiliated with Kick.</description>
+    <platform>all</platform>
+    <assets>
+      <icon>resources/icon.png</icon>
+    </assets>
+    <license>MIT</license>
+    <news>1.0.3 - New icon and developer name</news>
+  </extension>
+</addon>

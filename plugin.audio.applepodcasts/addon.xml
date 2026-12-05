@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.audio.applepodcasts" name="Apple Podcasts" version="1.0.0" provider-name="ANGAD Software">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>audio</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Browse, search and play podcasts from the Apple Podcasts directory</summary>
+    <description lang="en_GB">Uses Apple's public iTunes Search API and Top Charts feed to find podcasts, then plays episodes directly from each podcast's public RSS feed. Includes local subscriptions. Not affiliated with Apple.</description>
+    <platform>all</platform>
+    <license>GPL-3.0-only</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+    <source></source>
+  </extension>
+</addon>
