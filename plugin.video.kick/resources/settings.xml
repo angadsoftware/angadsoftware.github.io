@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<settings version="1">
+  <section id="plugin.video.kick">
+    <category id="general" label="30100">
+      <group id="1">
+        <setting id="use_ia" type="boolean" label="30101">
+          <level>0</level>
+          <default>false</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="page_size" type="integer" label="30102">
+          <level>0</level>
+          <default>32</default>
+          <constraints><minimum>8</minimum><step>8</step><maximum>64</maximum></constraints>
+          <control type="slider" format="integer"><popup>false</popup></control>
+        </setting>
+      </group>
+    </category>
+    <category id="network" label="30110">
+      <group id="1">
+        <setting id="user_agent" type="string" label="30111">
+          <level>0</level>
+          <default>Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36</default>
+          <control type="edit" format="string"><heading>30111</heading></control>
+        </setting>
+        <setting id="cookie" type="string" label="30112">
+          <level>0</level>
+          <default></default>
+          <constraints><allowempty>true</allowempty></constraints>
+          <control type="edit" format="string"><heading>30112</heading></control>
+        </setting>
+      </group>
+    </category>
+  </section>
+</settings>

@@ -1,0 +1,116 @@
+# Kodi Media Center language file
+# Addon Name: PeerTube
+# Addon id: plugin.video.peertube
+# Addon Provider: ANGAD Software
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30000"
+msgid "Trending"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Recently added"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Most viewed"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Local videos"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Live now"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Categories"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Search"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Next page"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Go to channel"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Select quality"
+msgstr ""
+
+msgctxt "#30010"
+msgid "No playable stream found"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Could not reach the PeerTube instance"
+msgstr ""
+
+msgctxt "#30012"
+msgid "No results"
+msgstr ""
+
+msgctxt "#30013"
+msgid "Search PeerTube"
+msgstr ""
+
+msgctxt "#30100"
+msgid "General"
+msgstr ""
+
+msgctxt "#30101"
+msgid "PeerTube instance URL"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Search the whole network with SepiaSearch"
+msgstr ""
+
+msgctxt "#30103"
+msgid "Videos per page"
+msgstr ""
+
+msgctxt "#30104"
+msgid "Show sensitive (NSFW) content"
+msgstr ""
+
+msgctxt "#30110"
+msgid "Playback"
+msgstr ""
+
+msgctxt "#30111"
+msgid "Preferred quality"
+msgstr ""
+
+msgctxt "#30112"
+msgid "Best available"
+msgstr ""
+
+msgctxt "#30113"
+msgid "Up to 1080p"
+msgstr ""
+
+msgctxt "#30114"
+msgid "Up to 720p"
+msgstr ""
+
+msgctxt "#30115"
+msgid "Up to 480p"
+msgstr ""
+
+msgctxt "#30116"
+msgid "Up to 360p"
+msgstr ""
+
+msgctxt "#30117"
+msgid "Ask every time"
+msgstr ""

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<settings>
+  <category label="30000">
+    <setting id="country" type="text" label="30001" default="au"/>
+    <setting id="episode_limit" type="number" label="30002" default="100"/>
+  </category>
+</settings>

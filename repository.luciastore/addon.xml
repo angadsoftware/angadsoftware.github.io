@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.luciastore" name="Lucia Store" version="1.0.0" provider-name="ANGAD Software">
+    <extension point="xbmc.addon.repository" name="Lucia Store Repository">
+        <dir>
+            <info compressed="false">https://angadsoftware.github.io/addons.xml</info>
+            <checksum>https://angadsoftware.github.io/addons.xml.md5</checksum>
+            <datadir zip="true">https://angadsoftware.github.io/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary>Lucia Store Kodi Repository</summary>
+        <description>Official repository for ANGAD Software Kodi add-ons.</description>
+        <platform>all</platform>
+    </extension>
+</addon>

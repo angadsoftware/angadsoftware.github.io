@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30000"
+msgid "General"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Store country code (e.g. au, us, gb)"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Max episodes to list per podcast"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Top Podcasts"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Search"
+msgstr ""
+
+msgctxt "#30012"
+msgid "My Subscriptions"
+msgstr ""
+
+msgctxt "#30013"
+msgid "Subscribe"
+msgstr ""
+
+msgctxt "#30014"
+msgid "Unsubscribe"
+msgstr ""
+
+msgctxt "#30015"
+msgid "No results found"
+msgstr ""
+
+msgctxt "#30016"
+msgid "Could not load data. Check your connection."
+msgstr ""

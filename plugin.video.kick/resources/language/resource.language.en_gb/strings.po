@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30100"
+msgid "General"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Use InputStream Adaptive for playback"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Items per page"
+msgstr ""
+
+msgctxt "#30110"
+msgid "Network"
+msgstr ""
+
+msgctxt "#30111"
+msgid "User-Agent"
+msgstr ""
+
+msgctxt "#30112"
+msgid "Cookie header (e.g. cf_clearance=...; optional, for Cloudflare blocks)"
+msgstr ""
