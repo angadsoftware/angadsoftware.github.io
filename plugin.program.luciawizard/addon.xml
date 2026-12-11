@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.program.luciawizard" name="Lucia Wizard" version="1.0.0" provider-name="ANGAD Software">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Lucia Wizard - build installer by ANGAD Software</summary>
+    <description lang="en_GB">Lucia Wizard installs and updates the Lucia build. Installing a build completely wipes your current Kodi setup and replaces it. Created by ANGAD Software.</description>
+    <disclaimer lang="en_GB">Installing a build erases your existing addons, settings and data. Use at your own risk.</disclaimer>
+    <platform>all</platform>
+    <news>1.0.0 - Initial release</news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
