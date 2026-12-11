@@ -230,4 +230,22 @@
 		<description lang="zh_TW">Confluence 是從 Kodi 9.11 開始預設的面板。它結合了許多受歡迎面板的概念，且試圖包含並整合它們的優點，使第一次使用 Kodi 的使用者可以簡單地上手。</description>
 	</extension>
 </addon>
+<addon id="skin.zonfluence" version="1.0.0" name="Zonfluence" provider-name="ANGAD Software">
+	<requires>
+		<import addon="xbmc.gui" version="5.18.0"/>
+	</requires>
+	<extension point="xbmc.gui.skin" debugging="false" effectslowdown="1.0">
+		<res width="1920" height="1080" aspect="16:9" default="true" folder="1080p" />
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<platform>all</platform>
+		<license>GNU General Public License version 2</license>
+		<assets>
+			<icon>resources/icon.png</icon>
+		</assets>
+		<news>First public release of Zonfluence by ANGAD Software.</news>
+		<summary lang="en_GB">Zonfluence: a modern teal glass skin for Kodi by ANGAD Software.</summary>
+		<description lang="en_GB">Zonfluence is a rounded, glass-style skin with a floating Home dock, add-on shelf, Showcase library view, console-style Arcade, restyled player controls and an original wallpaper set. Derived from the Confluence skin by Jezz_X and Team Kodi (GPL-2.0).</description>
+	</extension>
+</addon>
 </addons>
